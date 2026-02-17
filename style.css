@@ -1,0 +1,16 @@
+#titulo-principal{
+    background-color: blueviolet;
+    font-weight: 700;
+    height: 40px;
+}
+#parrafop{
+    background-color: aqua;
+}
+
+#primer-paf{
+    margin: 20px;
+}
+
+.lista_uno{
+    color: cornflowerblue;
+}
